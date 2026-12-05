@@ -11,7 +11,6 @@ public:
         }
         string res = "";
         while(!st.empty()){
-
             res += st.top();
             st.pop();
         }
