@@ -1,5 +1,15 @@
 class Solution {
 public:
+ vector<int> solvePos(int val){
+        vector<int>pos(4, 0);
+        int j = 3;
+        while(val > 0){
+            int t = val%2;
+            pos[j--] = t;
+            val = val >> 1; 
+        }
+        return pos;
+    }
     int minStepsToTarget(vector<vector<int>>& grid, vector<int>& target) {
         int m = grid.size();
         int n = grid[0].size();
@@ -31,11 +41,12 @@ public:
             q.pop();
             int drow[] = {-1, 0, 1, 0};
             int dcol[] = {0, 1, 0, -1};
+             vector<int>pos = solvePos(val);
             for (int d = 0; d < 4; d++) {
                 int nr = drow[d] + r;
                 int nc = dcol[d] + c;
-                if (nr >= 0 && nr < m && nc >= 0 && nc < n &&
-                    !visited[nr][nc] && (val & (1 << d))) {
+                if (pos[4 - d - 1] == 1 && nr >= 0 && nr < m && nc >= 0 && nc < n &&
+                    !visited[nr][nc]) {
 
                     visited[nr][nc] = 1;
                     q.push({{nr, nc}, s + 1});
