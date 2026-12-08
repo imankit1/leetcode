@@ -3,7 +3,7 @@ public:
     int coinChange(vector<int>& coins, int amount) {
         int n = coins.size();
         vector<vector<int>>dp(n + 1, vector<int>(amount + 1, 0));
-        for(int i = 1; i <= amount; i++){
+        for(int i = 0; i <= amount; i++){
             dp[0][i] = 1e9;
         }
         
