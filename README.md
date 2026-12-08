@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/imankit1/leetcode/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/imankit1/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/imankit1/leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/imankit1/leetcode/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/imankit1/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0380-insert-delete-getrandom-o1](https://github.com/imankit1/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0413-arithmetic-slices](https://github.com/imankit1/leetcode/tree/master/0413-arithmetic-slices) |
@@ -507,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/imankit1/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/imankit1/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/imankit1/leetcode/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/imankit1/leetcode/tree/master/0322-coin-change) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/imankit1/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/imankit1/leetcode/tree/master/0733-flood-fill) |
 | [0998-check-completeness-of-a-binary-tree](https://github.com/imankit1/leetcode/tree/master/0998-check-completeness-of-a-binary-tree) |
@@ -571,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/imankit1/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/imankit1/leetcode/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/imankit1/leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/imankit1/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/imankit1/leetcode/tree/master/0338-counting-bits) |
 | [0368-largest-divisible-subset](https://github.com/imankit1/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0413-arithmetic-slices](https://github.com/imankit1/leetcode/tree/master/0413-arithmetic-slices) |
@@ -951,4 +954,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/imankit1/leetcode/tree/master/1201-ugly-number-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/imankit1/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/imankit1/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
