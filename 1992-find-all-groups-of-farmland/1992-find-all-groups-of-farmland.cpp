@@ -4,8 +4,8 @@ public:
 int m, n;
 void dfs(int row, int col, int srow, int scol, int& erow, int& ecol, vector<vector<int>>& land){
     
-    if(row >= m) return;
-    if(col >= n) return;
+    // if(row >= m) return;
+    // if(col >= n) return;
 
     land[row][col] = 0;
 
