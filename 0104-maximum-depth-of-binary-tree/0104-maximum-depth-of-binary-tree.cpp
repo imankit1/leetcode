@@ -11,18 +11,15 @@
  */
 class Solution {
 public:
-    int solve(TreeNode* root){
-        if(root==NULL){
-            return 0;
-        }
-        int left=solve(root->left);
-        int right=solve(root->right);
-
-        return max(left, right)+1;
-    }
     int maxDepth(TreeNode* root) {
+        if(root == NULL) return 0;
 
-        return solve(root);
-        
+        if(!root->left && !root->right) return 1;
+
+        int left = 1 + maxDepth(root->left);
+        int right =1 + maxDepth(root->right);
+
+        return max(left , right);
+
     }
 };
