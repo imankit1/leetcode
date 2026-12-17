@@ -14,12 +14,12 @@ public:
     int maxDepth(TreeNode* root) {
         if(root == NULL) return 0;
 
-        if(!root->left && !root->right) return 1;
+        // if(!root->left && !root->right) return 1;
 
-        int left = 1 + maxDepth(root->left);
-        int right =1 + maxDepth(root->right);
+        int left = maxDepth(root->left);
+        int right =maxDepth(root->right);
 
-        return max(left , right);
+        return 1 + max(left , right);
 
     }
 };
