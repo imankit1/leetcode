@@ -16,9 +16,22 @@ public:
     }
     int coinChange(vector<int>& coins, int amount) {
         int n = coins.size();
-        vector<vector<int>>dp(n + 1, vector<int>(amount + 1, -1));
-        int res =  solveCoin(n - 1, coins, amount, dp);
-        if(res == 1e9) return -1;
-        return res;
+        // vector<vector<int>>dp(n + 1, vector<int>(amount + 1, -1));
+        // int res =  solveCoin(n - 1, coins, amount, dp);
+        // if(res == 1e9) return -1;
+        // return res;
+
+        vector<vector<int>>dp(n + 1, vector<int>(amount + 1, 0));
+
+        for(int i = 1; i <= amount; i++) dp[0][i] = 1e9;
+
+        for(int i = 1; i <= n; i++){
+            for(int j = 1; j <= amount ; j++){
+                if(j < coins[i - 1]) dp[i][j] = dp[i - 1][j];
+                else dp[i][j] = min(dp[i - 1][j], 1 + dp[i][j - coins[i - 1]]);
+            }
+        }
+        int ans = dp[n][amount];
+        return ans == 1e9 ? -1 : ans;
     }
 };
