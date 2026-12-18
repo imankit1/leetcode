@@ -19,7 +19,7 @@ public:
     int longestCommonSubsequence(string s1, string s2) {
         int n = s1.size();
         int m = s2.size();
-        vector<vector<int>> dp(n + 1, vector<int>(m + 1, -1));
+        vector<vector<int>> dp(n + 1, vector<int>(m + 1, 0));
         // return solve(n , m, s1, s2, dp);
 
         //base case
