@@ -1,20 +1,18 @@
 class Solution {
 public:
-   
-    void solve(int i, vector<int>& nums, int target, int sum, int& cnt){
-        //base case
-        if(i == nums.size()) {
-            if(sum == target) cnt++;
-            return;
+    int n;
+    int solve(int i, int sum, vector<int>& nums, int target){
+        if(i == n){
+            if(target == sum) return 1;
+            return 0;
         }
+        int pickPlus = solve(i + 1, sum + nums[i], nums, target);
+        int pickMinus = solve(i + 1, sum - nums[i], nums, target);
 
-        solve(i + 1, nums, target, sum + nums[i], cnt);
-        solve(i + 1, nums, target, sum - nums[i], cnt);
+        return pickPlus + pickMinus;
     }
     int findTargetSumWays(vector<int>& nums, int target) {
-        int cnt = 0;
-        solve(0, nums, target, 0, cnt);
-        return cnt;
-
+        n = nums.size();
+        return solve(0, 0, nums, target);
     }
 };
