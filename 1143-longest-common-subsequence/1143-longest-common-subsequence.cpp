@@ -1,3 +1,40 @@
+//brute force 
+class Solution {
+public:
+    void solve(int i, string s, vector<string>&s1, string temp, int n){
+        if(i >= n){
+            s1.push_back(temp);
+            return;
+        }
+
+        solve(i + 1, s, s1, temp + s[i], n);
+        solve(i + 1, s, s1, temp, n);
+    }
+    int longestCommonSubsequence(string text1, string text2) {
+        vector<string>s1;
+        vector<string>s2;
+
+        int n = text1.size();
+        int m = text2.size();
+
+        solve(0, text1, s1, "", n);
+        solve(0, text2, s2, "", m);
+
+        int maxii = 0;
+       for(int i = 0; i < s1.size(); i++){
+        for(int j = 0; j < s2.size(); j++){
+            if(s1[i] == s2[j]) {
+              maxii = max(maxii, (int)s1[i].size());
+          }
+        }
+       }
+        return maxii;
+
+
+    }
+};
+_______________________________________________________________________________
+
 class Solution {
 public:
     int solve(int idx1, int idx2, string s1, string s2,
