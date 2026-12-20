@@ -1,13 +1,13 @@
 class Solution {
 public:
     int mod=1e9+7;
-    vector<int>pSE(vector<int>& arr){
+    vector<int>getNSL(vector<int>& arr){
         int n=arr.size();
         stack<int>st;
         st.push(-1);
         vector<int>result(n, -1);
         for(int i=0;i<n;i++){
-            while(st.top()!=-1 && arr[st.top()]>arr[i]) st.pop();
+            while(st.top() != -1 && arr[st.top()]>arr[i]) st.pop();
             
             result[i]=st.top();
             st.push(i);
@@ -15,14 +15,15 @@ public:
         
         return result;
     }
-vector<int>nSE(vector<int>& arr){
+vector<int>getNSR(vector<int>& arr){
       stack<int>st;
       int n=arr.size();
       vector<int>result(n);
+      
       for(int i=n-1;i>=0;i--){
           while(!st.empty() && arr[st.top()]>=arr[i]) st.pop();
           
-          result[i]=st.empty()? n :st.top();
+          result[i]=st.empty() ? n : st.top();
           
           st.push(i);
           
@@ -32,8 +33,8 @@ vector<int>nSE(vector<int>& arr){
   }
     int sumSubarrayMins(vector<int>& arr) {
 
-        vector<int>nse=nSE(arr);
-        vector<int>pse=pSE(arr);
+        vector<int>nse=getNSL(arr);
+        vector<int>pse=getNSR(arr);
         int n=arr.size();
 
         long long result=0;
