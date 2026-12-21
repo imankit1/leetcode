@@ -29,7 +29,7 @@ public:
 
                 if(nrow >= 0 && nrow < m && ncol >= 0 && ncol < n && board[nrow][ncol] == 'O' && visited[nrow][ncol] == 0){
                     q.push({nrow, ncol});
-                    visited[nrow][ncol] = 1;
+                    // visited[nrow][ncol] = 1;
                 }
             }
         }
