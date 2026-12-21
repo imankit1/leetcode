@@ -18,7 +18,7 @@ public:
     int uniquePathsWithObstacles(vector<vector<int>>& mat) {
         m = mat.size(); //row
         n = mat[0].size(); //col
-        dp.assign(101, vector<int>(101, -1));
+        dp.assign(100, vector<int>(100, -1));
         return solve(0, 0, mat);
     }
 };
