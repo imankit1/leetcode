@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/imankit1/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/imankit1/leetcode/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/imankit1/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/imankit1/leetcode/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/imankit1/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/imankit1/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/imankit1/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/imankit1/leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/imankit1/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/imankit1/leetcode/tree/master/0089-gray-code) |
 | [0191-number-of-1-bits](https://github.com/imankit1/leetcode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/imankit1/leetcode/tree/master/0268-missing-number) |
@@ -853,6 +855,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/imankit1/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/imankit1/leetcode/tree/master/0089-gray-code) |
 | [0401-binary-watch](https://github.com/imankit1/leetcode/tree/master/0401-binary-watch) |
 | [0494-target-sum](https://github.com/imankit1/leetcode/tree/master/0494-target-sum) |
