@@ -3,7 +3,7 @@ public:
     int maxLevel(int x, int fastRate, int slowRate, int t) {
         int time = 0;
         int p = x;
-        while(time  < t){
+        while(p < 100 && time  < t){
             if(p  < 70){
                if(time + fastRate <= t) p++;
                 time += fastRate;
@@ -13,6 +13,6 @@ public:
                 time += slowRate;
             }
         }
-        return min(p, 100);
+        return p;
     }
 };
