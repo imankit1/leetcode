@@ -4,14 +4,15 @@ public:
         int time = 0;
         int p = x;
         while(p < 100 && time  < t){
-            if(p  < 70){
-               if(time + fastRate <= t) p++;
+            if(p  < 70 && time + fastRate <= t){
+                 p++;
                 time += fastRate;
             }
-            else{
-              if(time + slowRate <= t)  p++;
+            else if(time + slowRate <= t){
+                p++;
                 time += slowRate;
             }
+            else break;
         }
         return p;
     }
