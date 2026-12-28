@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3797-design-spreadsheet](https://github.com/imankit1/leetcode/tree/master/3797-design-spreadsheet) |
 | [3934-coupon-code-validator](https://github.com/imankit1/leetcode/tree/master/3934-coupon-code-validator) |
 | [3934-smallest-unique-subarray](https://github.com/imankit1/leetcode/tree/master/3934-smallest-unique-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/imankit1/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4107-find-missing-elements](https://github.com/imankit1/leetcode/tree/master/4107-find-missing-elements) |
 ## Binary Search
 |  |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3643-zero-array-transformation-ii](https://github.com/imankit1/leetcode/tree/master/3643-zero-array-transformation-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/imankit1/leetcode/tree/master/3719-longest-balanced-subarray-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/imankit1/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/imankit1/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
