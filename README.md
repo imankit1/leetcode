@@ -862,6 +862,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/imankit1/leetcode/tree/master/0039-combination-sum) |
+| [0052-n-queens-ii](https://github.com/imankit1/leetcode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/imankit1/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/imankit1/leetcode/tree/master/0089-gray-code) |
 | [0401-binary-watch](https://github.com/imankit1/leetcode/tree/master/0401-binary-watch) |
@@ -1030,4 +1031,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/imankit1/leetcode/tree/master/0146-lru-cache) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/imankit1/leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
